@@ -1,17 +1,16 @@
-- Record today's date and the link to the first block of the PARA page: boolean
-   - `true` default
-   - `false`
-- Use page-tags Selection List: text
-   > Entry page titles separated by commas(,)
-   - `Index,` default
-
-- Record today's date and the link to the first block of the page
+- In the first block, record today's date and its link. Except for the PARA page.: boolean
    - `true`
    - `false` default
+- In the first block, record today's date and a link to the PARA page.: boolean
+   - `true` default
+   - `false`
 - Use a DONE marker when recording on the Archives page
    - `true`
    - `false` default
-- Enable slash command menu for PARA method [#14](https://github.com/YU000jp/logseq-plugin-quickly-para-method/issues/14)
+- Enable slash command menu for PARA method
    > ⚠️need to turn off this plugin or restart Logseq to take effect
    - `true` default
    - `false`
+- Pick-list options in popup menu
+   > Entry page names separate by line breaks. Without `#`.
+   - (text)
