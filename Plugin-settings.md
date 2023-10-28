@@ -1,16 +1,37 @@
-- In the first block, record today's date and its link. Except for the PARA page.: boolean
-   - `true`
-   - `false` default
-- In the first block, record today's date and a link to the PARA page.: boolean
-   - `true` default
-   - `false`
-- Use a DONE marker when recording on the Archives page
-   - `true`
-   - `false` default
-- Enable slash command menu for PARA method
-   > ⚠️need to turn off this plugin or restart Logseq to take effect
-   - `true` default
-   - `false`
-- Pick-list options in popup menu
-   > Entry page names separate by line breaks. Without `#`.
-   - (text)
+- ページタグをつけるかどうか
+  - `true` default
+  - `false`
+
+- Recode > Just record without adding tags.
+  - `false` default
+
+- Recode > In the first block, record current date and its link. Except for the PARA page.
+  - `false`
+
+- Recode > In the first block, record current date and its link to the PARA page.
+  - `true`
+
+- 次ごとの分類をおこなう
+  - `true` default
+  - `false`
+
+- Recode > Sort by month > Link to the month page
+  - `true` default
+  - `false`
+
+- Recode > Sort by month > Separator
+  - default: `>`
+
+- Recode > Add a DONE marker when recording on the Archives
+  - `false`
+
+- Slash command > Enable items
+  - `true`
+  > `/Projects` `/Areas of responsibility` `/Resources` `/Archives` `/Inbox` (⚠️To enable or disable it, restart Logseq or turn off the plugin)
+
+- Menu > Pick-list options
+  - Entry page names separate by line breaks. Without `#`.
+  - default: "Index\nReadLATER"
+
+- Change > Inbox page name
+  - default: `Inbox`
