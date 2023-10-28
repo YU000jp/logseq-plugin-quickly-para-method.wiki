@@ -11,7 +11,7 @@
 - Recode > In the first block, record current date and its link to the PARA page.
   - `true`
 
-- 次ごとの分類をおこなう
+- Recode > Sort by month
   - `true` default
   - `false`
 
