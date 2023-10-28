@@ -31,7 +31,6 @@
 
 - Menu > Pick-list options
   - Entry page names separate by line breaks. Without `#`.
-  - default: "Index\nReadLATER"
 
 - Change > Inbox page name
   - default: `Inbox`
