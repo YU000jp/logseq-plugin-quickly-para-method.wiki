@@ -1,4 +1,4 @@
-- ページタグをつけるかどうか
+- Recode > Just record without adding tags.
   - `true` default
   - `false`
 
