@@ -1,8 +1,5 @@
 - Recode > Just record without adding tags.
-  - `true` default
-  - `false`
-
-- Recode > Just record without adding tags.
+  - `true`
   - `false` default
 
 - Recode > In the first block, record current date and its link. Except for the PARA page.
